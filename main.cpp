@@ -92,8 +92,7 @@ int main() {
                 }
 
                 char** cargs {new char*[argVector.size() + 2]};
-
-               cargs[0] = filePath.string().data();
+                cargs[0] = filePath.string().data();
                 for (size_t i {0}; i < argVector.size(); ++i) {
                     cargs[i + 1] = argVector[i].data();
                 }
